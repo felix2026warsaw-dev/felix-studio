@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FELIX Web Solutions — Profesjonalne Strony Internetowe w 48h | 1190 zł</title>
+    <meta name="description" content="FELIX Web Solutions — nowoczesne, szybkie i skuteczne strony internetowe dla firm w 48h za 1190 zł. Szczecin i cała Polska. Płatność po akceptacji wyglądu.">
+    <script src="https://tailwindcss.com"></script>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #06040d;
+            color: #ffffff;
+        }
+        .purple-btn {
+            background: linear-gradient(90deg, #9333ea 0%, #7c3aed 50%, #6d28d9 100%);
+            box-shadow: 0 0 28px rgba(147, 51, 234, 0.55);
+        }
+        .purple-btn:hover {
+            box-shadow: 0 0 38px rgba(168, 85, 247, 0.85);
+        }
+        .purple-text {
+            background: linear-gradient(90deg, #c084fc 0%, #9333ea 55%, #7c3aed 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glass-panel {
+            background: rgba(17, 12, 34, 0.82);
+            backdrop-filter: blur(14px);
+            border: 1px solid rgba(168, 85, 247, 0.25);
+        }
+        .hero-bg {
+            background-image:
+                linear-gradient(90deg, rgba(6, 4, 13, 0.96) 0%, rgba(12, 7, 28, 0.85) 50%, rgba(28, 12, 58, 0.65) 100%),
+                url('https://unsplash.com');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-purple-600 selection:text-white">
+
+    <header class="fixed top-0 w-full z-50 bg-[#06040d]/90 backdrop-blur-md border-b border-purple-900/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-4">
+            <a href="#" class="flex items-center gap-3 shrink-0">
+                <svg class="w-9 h-9 text-purple-500" viewBox="0 0 40 40" fill="none">
+                    <path d="M8 8H34L29 15H15V19H27L23 25H15V34L8 30V8Z" fill="#9333ea"/>
+                </svg>
+                <div class="leading-none">
+                    <div class="font-black text-xl tracking-wider text-white">FELIX</div>
+                    <div class="text-[9px] font-semibold tracking-[0.22em] text-zinc-400 uppercase mt-0.5">Web Solutions</div>
+                </div>
+            </a>
+
+            <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-zinc-300">
+                <a href="#start" class="text-white border-b-2 border-purple-500 pb-1">Start</a>
+                <a href="#uslugi" class="hover:text-purple-400 transition">Usługi</a>
+                <a href="#portfolio" class="hover:text-purple-400 transition">Portfolio</a>
+                <a href="#opinie" class="hover:text-purple-400 transition">Opinie</a>
+                <a href="#kontakt" class="hover:text-purple-400 transition">Kontakt</a>
+            </nav>
+
+            <div class="flex items-center gap-4 text-xs sm:text-sm">
+                <a href="tel:+48787365198" class="hidden sm:flex items-center gap-2 text-zinc-200 hover:text-purple-400 transition font-medium">
+                    <span>📞</span> +48 787 365 198
+                </a>
+                <a href="mailto:felix2026warsaw@gmail.com" class="hidden xl:flex items-center gap-2 text-zinc-300 hover:text-purple-400 transition">
+                    <span>✉️</span> felix2026warsaw@gmail.com
+                </a>
+                <a href="https://wa.me." target="_blank" rel="noopener noreferrer" class="purple-btn text-white font-semibold px-4 py-2.5 rounded-full text-xs sm:text-sm transition">
+                    WhatsApp ↗
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section id="start" class="hero-bg pt-32 pb-20 px-4 sm:px-6 relative overflow-hidden border-b border-purple-900/40">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-12 items-center relative z-10">
+            <div class="lg:col-span-7 space-y-6">
+                <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight leading-[1.1]">
+                    Profesjonalne<br>
+                    <span class="purple-text">Strony WWW</span><br>
+                    dla Twojego Biznesu
+                </h1>
+
+                <p class="text-base sm:text-lg text-zinc-300 max-w-xl leading-relaxed">
+                    Nowoczesne, szybkie i skuteczne strony internetowe w <strong class="text-white">48 godzin za 1 190 zł</strong>, które pomagają zdobywać klientów online. Płatność dopiero po akceptacji gotowego wyglądu!
+                </p>
+
+                <div class="flex items-center gap-2 text-sm sm:text-base font-medium text-zinc-200">
+                    <span class="text-purple-400 text-lg">📍</span>
+                    <span>Szczecin • Cała Polska</span>
+                </div>
+
+                <div class="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+                    <a href="#kontakt" class="purple-btn text-white font-bold px-8 py-4 rounded-full text-center text-base transition">
+                        Bezpłatna wycena →
+                    </a>
+                    <a href="https://wa.me." target="_blank" rel="noopener noreferrer" class="glass-panel hover:border-purple-400 text-white font-semibold px-7 py-4 rounded-full text-center text-base transition">
+                        Napisz na WhatsApp
+                    </a>
+                </div>
+
+                <div class="pt-6 grid grid-cols-3 gap-4 max-w-xl border-t border-purple-900/40">
+                    <div class="flex items-center gap-2.5">
+                        <span class="text-purple-400 text-xl">⚡</span>
+                        <div class="text-xs sm:text-sm leading-tight">
+                            <div class="font-bold text-white">Szybkość</div>
+                            <div class="text-zinc-400">Realizacja 48h</div>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2.5 border-x border-purple-900/40 px-3">
+                        <span class="text-purple-400 text-xl">🛡️</span>
+                        <div class="text-xs sm:text-sm leading-tight">
+                            <div class="font-bold text-white">Bezpieczeństwo</div>
+                            <div class="text-zinc-400">0 zł za hosting</div>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2.5">
+                        <span class="text-purple-400 text-xl">📈</span>
+                        <div class="text-xs sm:text-sm leading-tight">
+                            <div class="font-bold text-white">Rozwój firmy</div>
+                            <div class="text-zinc-400">Więcej klientów</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="inline-flex items-center gap-4 px-5 py-3 rounded-full glass-panel text-xs sm:text-sm">
+                    <div class="flex items-center gap-2.5">
+                        <span class="text-purple-400 text-lg">🏆</span>
+                        <span class="text-zinc-200 font-medium">Profesjonalne rozwiązania dla firm</span>
+                    </div>
+                    <span class="text-zinc-700">|</span>
+                    <div>
+                        <div class="text-purple-400 tracking-wider text-xs">★★★★★</div>
+                        <div class="text-[11px] text-zinc-400">5.0 Ocena klientów</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lg:col-span-5">
+                <div class="glass-panel rounded-3xl p-6 sm:p-8 shadow-[0_0_50px_rgba(126,34,206,0.35)]">
+                    <div class="flex items-center gap-2 mb-5 pb-3 border-b border-purple-900/40">
+                        <span class="w-3 h-3 rounded-full bg-rose-500"></span>
+                        <span class="w-3 h-3 rounded-full bg-amber-400"></span>
+                        <span class="w-3 h-3 rounded-full bg-emerald-400"></span>
+                        <span class="ml-2 text-xs text-zinc-400">felixwebsolutions.pl</span>
+                    </div>
+                    <div class="rounded-2xl p-6 bg-gradient-to-br from-purple-950 via-[#120929] to-zinc-950 border border-purple-500/30 space-y-4">
+                        <div class="text-xs font-bold tracking-widest text-purple-300 uppercase">FELIX WEB SOLUTIONS</div>
+                        <h2 class="text-2xl font-extrabold leading-snug">Twój Biznes <span class="purple-text">Online</span></h2>
+                        <p class="text-xs text-zinc-300 leading-relaxed">Nowoczesne strony WWW. Realne wyniki. Pakiet kompletny bez abonamentu miesięcznego.</p>
+                        <div class="pt-3 flex items-center justify-between border-t border-purple-500/20">
+                            <div>
+                                <div class="text-[11px] text-zinc-400">Cena kompletnej strony</div>
+                                <div class="text-2xl font-black text-white">1 190 zł</div>
+                            </div>
